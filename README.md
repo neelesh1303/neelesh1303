@@ -24,7 +24,6 @@
 - ⚙️ I build **backend-heavy full-stack apps** — APIs, auth, caching, CI/CD, and **LLM/RAG** integrations
 - 🧠 **500+ DSA problems** solved in C++ · LeetCode global rank **~1533**
 - 🏛️ Management Core Team · **The BYTE Club, NIE** — 10+ workshops & coding events for 200+ students
-- 🎸 Off-screen: guitar & singing — performed at NIE and inter-college events
 - 💼 **Open to:** SDE · Backend · AI Engineer roles (full-time / internship) — available immediately
 
 ---
