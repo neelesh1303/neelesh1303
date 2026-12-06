@@ -24,6 +24,7 @@
 - ⚙️ I build **backend-heavy full-stack apps** — APIs, auth, caching, CI/CD, and **LLM/RAG** integrations
 - 🧠 **500+ DSA problems** solved in C++ · LeetCode global rank **~1533**
 - 🏛️ Management Core Team · **The BYTE Club, NIE** — 10+ workshops & coding events for 200+ students
+- 🎸 Off-screen: guitar & singing — performed at NIE and inter-college events
 - 💼 **Open to:** SDE · Backend · AI Engineer roles (full-time / internship) — available immediately
 
 ---
@@ -93,6 +94,8 @@
 ### 🤟 SignBridge *(major project)*
 **Inclusive classroom platform for Indian Sign Language**
 
+🏆 **4th place — DevJams VIT** (first version built in 36 hrs)
+
 <a href="https://github.com/neelesh1303/MAJOR_PROJECT_SignBridge"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 `React` `Vite` `Tailwind` `FastAPI` `MediaPipe` `scikit-learn`
@@ -119,7 +122,7 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🔎 FinNIE
 **Lost & Found platform**
@@ -130,17 +133,6 @@
 
 - Report, search & filter lost/found items with image upload
 - Keyword search + category filters with **sub-10ms queries**
-
-</td>
-<td width="50%" valign="top">
-
-### 🏆 Sign ↔ Speech Translator
-**DevJams VIT — 4th place, built in 36 hrs**
-
-`Python` `OpenCV` `Whisper` `ML`
-
-- Real-time sign ↔ speech ↔ text translation for classrooms
-- Trained on **180+ gesture samples**, ~**80% accuracy**
 
 </td>
 </tr>
@@ -167,13 +159,6 @@
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="3D contribution graph"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neelesh1303/neelesh1303/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/neelesh1303/neelesh1303/output/github-snake.svg" width="95%" alt="contribution snake"/>
-  </picture>
 </p>
 
 ---
