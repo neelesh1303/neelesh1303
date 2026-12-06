@@ -1,7 +1,6 @@
 <!-- ===================== HEADER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Neelesh%20Kumar%20Tripathi&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20Full-Stack%20Engineer%20%E2%80%A2%20GenAI%20Builder&descAlignY=56&descSize=17&animation=fadeIn" width="100%"/>
-</p>
+<h1 align="center">Hi, I'm Neelesh Kumar Tripathi 👋</h1>
+<h3 align="center">Backend & Full-Stack Engineer • GenAI Builder</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -164,11 +163,6 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=neelesh1303&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=neelesh1303&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=neelesh1303&theme=tokyonight&hide_border=true" width="60%"/>
 </p>
 
@@ -189,6 +183,3 @@
   <i>Building products. Solving problems. Learning every day. 🚀</i>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
-</p>
